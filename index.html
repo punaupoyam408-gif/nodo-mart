@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>NODO MART | Shop Smarter</title>
+<style>
+:root{--ink:#101827;--muted:#64748b;--line:#e5e7eb;--bg:#f6f8fb;--accent:#5b6ee1}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#101827;color:#fff;padding:18px max(18px,calc((100% - 1120px)/2)) 34px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:1.8px;font-size:22px}.tag{font-size:11px;border:1px solid #40506a;border-radius:30px;padding:6px 10px;color:#b8c7ff}
+.hero{padding:42px 0 18px;max-width:700px}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.04;margin:0 0 12px}.hero h1 span{color:#aab7ff}.hero p{color:#cbd5e1;line-height:1.6;margin:0 0 22px}
+.search{display:flex;background:#fff;border-radius:12px;padding:5px;max-width:620px}.search input{border:0;outline:0;padding:13px;flex:1;min-width:0;font-size:15px}.search button{border:0;background:var(--accent);color:#fff;border-radius:9px;padding:0 18px;font-weight:700}
+main{max-width:1120px;margin:auto;padding:26px 18px 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:8px 0 16px}.section-head h2{margin:0;font-size:22px}.muted{color:var(--muted);font-size:13px}
+.categories{display:flex;gap:9px;overflow:auto;padding:2px 0 18px}.cat{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:30px;padding:9px 15px;cursor:pointer;color:#334155}.cat.active{background:#e9edff;border-color:#b8c2ff;color:#293baf}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.visual{height:155px;background:linear-gradient(135deg,#eef2ff,#f8fafc);display:grid;place-items:center;font-size:48px}.content{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:#64748b}.content h3{font-size:16px;margin:0}.desc{font-size:13px;color:#64748b;line-height:1.45;min-height:36px}.price{font-size:19px;font-weight:800}.source{font-size:12px;color:#64748b}.buy{margin-top:auto;text-align:center;background:#101827;color:#fff;text-decoration:none;padding:11px;border-radius:9px;font-size:13px;font-weight:700}.buy:hover{background:#27364f}
+.note{background:#fff;border:1px solid var(--line);padding:16px;border-radius:13px;margin-top:22px;font-size:13px;line-height:1.6;color:#475569}.empty{display:none;text-align:center;padding:35px;color:var(--muted)}
+footer{background:#101827;color:#cbd5e1;padding:24px 18px;text-align:center;font-size:12px;line-height:1.7}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual{height:125px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr 1fr;gap:10px}.visual{height:105px}.content{padding:11px}.desc{font-size:12px}.buy{padding:10px 6px}.hero{padding-top:34px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><div class="brand">NODO MART</div><div class="tag">SMART SHOPPING HUB</div></div>
+  <section class="hero">
+    <h1>Shop Smarter.<br><span>Live Better.</span></h1>
+    <p>Discover products from trusted shopping platforms in one simple place.</p>
+    <div class="search"><input id="search" type="search" placeholder="Search products or categories..." aria-label="Search products"><button id="searchBtn">Search</button></div>
+  </section>
+</header>
+<main>
+  <div class="section-head"><div><h2>Explore products</h2><div class="muted">Starter catalogue — sample items only</div></div></div>
+  <nav class="categories" aria-label="Product categories">
+    <button class="cat active" data-cat="All">All</button><button class="cat" data-cat="Electronics">Electronics</button><button class="cat" data-cat="Fashion">Fashion</button><button class="cat" data-cat="Home">Home</button><button class="cat" data-cat="Accessories">Accessories</button>
+  </nav>
+  <section class="grid" id="products">
+    <article class="card" data-cat="Electronics" data-name="Wireless headphones">
+      <div class="visual">🎧</div><div class="content"><div class="eyebrow">Electronics · Sample</div><h3>Wireless Headphones</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+    <article class="card" data-cat="Fashion" data-name="Classic men's shirt">
+      <div class="visual">👔</div><div class="content"><div class="eyebrow">Fashion · Sample</div><h3>Classic Men's Shirt</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+    <article class="card" data-cat="Home" data-name="Kitchen storage organizer">
+      <div class="visual">🏠</div><div class="content"><div class="eyebrow">Home · Sample</div><h3>Kitchen Organizer</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+    <article class="card" data-cat="Accessories" data-name="Everyday wrist watch">
+      <div class="visual">⌚</div><div class="content"><div class="eyebrow">Accessories · Sample</div><h3>Everyday Wrist Watch</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+    <article class="card" data-cat="Electronics" data-name="Portable bluetooth speaker">
+      <div class="visual">🔊</div><div class="content"><div class="eyebrow">Electronics · Sample</div><h3>Bluetooth Speaker</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+    <article class="card" data-cat="Home" data-name="Desk lamp">
+      <div class="visual">💡</div><div class="content"><div class="eyebrow">Home · Sample</div><h3>Modern Desk Lamp</h3><div class="desc">Example listing for the future affiliate catalogue.</div><div class="price">Check latest price</div><div class="source">Marketplace: not connected</div><a class="buy" href="#" data-placeholder="true">Affiliate link not added</a></div>
+    </article>
+  </section>
+  <div class="empty" id="empty">No matching sample products. Try another search.</div>
+  <aside class="note"><strong>Affiliate disclosure:</strong> NODO MART may earn a commission when you buy through qualifying affiliate links, at no extra cost to you. Product prices, availability, images and descriptions will be shown only through approved data sources and must be kept current. This starter site does not yet connect to Amazon or Flipkart.</aside>
+</main>
+<footer>© <span id="year"></span> NODO MART · Independent product discovery website.<br>Amazon and Flipkart are trademarks of their respective owners. NODO MART is not affiliated with or endorsed by them.</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')], search=document.getElementById('search'), empty=document.getElementById('empty');
+let category='All';
+function filter(){const q=search.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const okCat=category==='All'||c.dataset.cat===category;const okText=(c.dataset.name+' '+c.dataset.cat).toLowerCase().includes(q);c.style.display=okCat&&okText?'flex':'none';if(okCat&&okText)count++;});empty.style.display=count?'none':'block';}
+document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;filter();}));
+search.addEventListener('input',filter);document.getElementById('searchBtn').addEventListener('click',filter);
+document.querySelectorAll('[data-placeholder]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert('This is a sample listing. Add an approved affiliate URL before publishing this product.');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
